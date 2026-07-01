@@ -1,0 +1,1 @@
+document.write("Seja bem vindo ao Java Script")
